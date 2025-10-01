@@ -1,0 +1,21 @@
+name: photo_favorites
+description: App de fotos con favoritos (Provider)
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  provider: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/foto1.png
+    - assets/foto2.png
+    - assets/foto3.png
+    - assets/foto4.png
+    - assets/foto5.png
+    - assets/foto6.png
+    - assets/foto7.png
+    - assets/foto8.png
